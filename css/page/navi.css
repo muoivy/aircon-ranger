@@ -1,0 +1,162 @@
+#header {
+	background: #4db1c5;
+	padding-bottom: 20px;
+}
+
+#header .wrap {
+	position: relative;
+	height: 160px;
+}
+
+#header h1 {
+	font-size: 11px;
+	color: #fff;
+	margin-bottom: 10px;
+}
+
+#header address {
+	position: absolute;
+	top: 10px;
+	right: 0;
+}
+
+#header .hd_ad {
+	font-size: 12px;
+	font-weight: 700;
+}
+
+#header .hd_contact_ti {
+	font-size: 21px;
+	font-weight: 800;
+	text-align: right;
+	line-height: 1.1em;
+}
+
+#header .hd_contact_tel {
+	text-align: right;
+	letter-spacing: 2px;
+	font-size: 45px;
+	transform: scale(0.8, 1);
+	font-weight: 700;
+	line-height: 1.0em;
+	margin-right: -35px;
+}
+
+#header .hd_contact_tel::before {
+	content: "Tel:";
+	font-size: 35px;
+}
+
+#header .hd_contact_tel a {
+	text-decoration: none;
+}
+
+#header .hd_contact_form {
+	text-align: right;
+	font-weight: 700;
+}
+
+#header .hd_contact_form a {
+	text-align: center;
+	color: #fff;
+	text-decoration: none;
+	display: inline-block;
+	background: #e60000;
+	width: 255px;
+}
+
+.navi_tel {
+	position: absolute;
+	top: 0px;
+	right: 90px;
+	height: 90px;
+	width: 90px;
+	background: #e60000;
+	text-align: center;
+}
+
+.navi_tel p {
+	margin-top: 15px;
+}
+
+.breadcrumb {
+	display: flex;
+	font-size: 0.8em;
+	margin-bottom: 15px;
+}
+
+.breadcrumb li::after {
+	content: ">";
+	padding: 0 5px;
+}
+
+.breadcrumb li:last-child::after {
+	content: none;
+}
+
+footer {
+	padding-top: 20px;
+	padding-bottom: 20px;
+	background: #000000;
+}
+
+#copyright {
+	text-align: center;
+	color: #fff;
+	font-weight: 800;
+	letter-spacing: 2px;
+	font-size: 1.2em;
+}
+
+@media screen and (max-width: 1450px) {
+
+#header .wrap {
+	height: auto;
+}
+
+#header h1 {
+	line-height: 1.4em;
+	margin-top: 10px;
+	text-align: center;
+	color: #000000;
+}
+
+.head_logo {
+	display: block;
+	position: inherit;
+	text-align: center;
+	margin-bottom: 0px;
+}
+
+#header address {
+	display: none;
+}
+
+}
+
+@media screen and (max-width: 768px) {
+
+#header .wrap {
+	height: auto;
+}
+
+#header h1 {
+	line-height: 1.4em;
+	margin-top: 10px;
+	text-align: center;
+	color: #000000;
+}
+
+.head_logo {
+	display: block;
+	position: inherit;
+	text-align: center;
+	margin-bottom: 0px;
+}
+
+#header address {
+	display: none;
+}
+
+}
+
