@@ -28,11 +28,11 @@
 </head>
 
 <body id="top">
-  
+
   <?php include 'common/meta_body.php'; ?>
-  
+
   <div id="wrapper">
-    
+
     <header id="header" class="header">
       <div class="header-top">
         <div class="header-top__logo"><img src="img/logo_top.svg" alt="SENDAI AIRCON RANGER"></div>
@@ -95,9 +95,9 @@
       </div>
       <!-- .header-main -->
     </header>
-    
+
     <article>
-      
+
       <section class="top-mainvisual">
         <ul class="top-mainvisual__slider">
           <li><img src="img/index/img_slider_01.png" alt=""></li>
@@ -225,9 +225,11 @@
                 <picture class="box-img">
                   <img src="img/index/img_service_01.jpg" alt="">
                 </picture>
-                <h3 class="box-ttl02">業務用エアコン洗浄<br>お見積り歓迎！</h3>
-                <a href="#" class="box-btn btn">詳しくはこちら</a>
-                <p class="box-txt">（※ 文章はダミーです）当社のエアコンクリーニングは徹底分解洗浄！洗浄のプロによるエアコンクリーニングをその目で確認してください。</p>
+                <div class="box-content">
+                  <h3 class="box-ttl02">業務用エアコン洗浄<br>お見積り歓迎！</h3>
+                  <a href="#" class="box-btn btn">詳しくはこちら</a>
+                  <p class="box-txt">（※ 文章はダミーです）当社のエアコンクリーニングは徹底分解洗浄！洗浄のプロによるエアコンクリーニングをその目で確認してください。</p>
+                </div>
               </div>
             </div>
             <!-- .top-service__item -->
@@ -239,9 +241,11 @@
                 <picture class="box-img">
                   <img src="img/index/img_service_02.jpg" alt="">
                 </picture>
-                <h3 class="box-ttl02">水漏れ、においなど…<br>エアコントラブルを解決！</h3>
-                <a href="#" class="box-btn btn">詳しくはこちら</a>
-                <p class="box-txt">（※ 文章はダミーです）当社のエアコンクリーニングは徹底分解洗浄！洗浄のプロによるエアコンクリーニングをその目で確認してください。</p>
+                <div class="box-content">
+                  <h3 class="box-ttl02">水漏れ、においなど…<br>エアコントラブルを解決！</h3>
+                  <a href="#" class="box-btn btn">詳しくはこちら</a>
+                  <p class="box-txt">（※ 文章はダミーです）当社のエアコンクリーニングは徹底分解洗浄！洗浄のプロによるエアコンクリーニングをその目で確認してください。</p>
+                </div>
               </div>
             </div>
             <!-- .top-service__item -->
@@ -251,10 +255,185 @@
       </section>
       <!-- .top-service -->
 
-    <?php include 'common/footer_access.php'; ?>
+      <section class="top-news">
+        <div class="inner">
+          <div class="top-news__list">
+            <div class="top-news__item top-news__item--campaign">
+              <h3 class="top-news__ttl">NEWS&amp;CAMPAIGN!</h3>
+              <p class="top-news__copy">ニュース＆キャンペーン</p>
+              <ul>
+                <li>
+                  <p class="date">2020年00月00日 更新</p>
+                  <a href="#" class="link">【コロナ対策応援企画】エアコンリフレッシュキャンペーン第2弾</a>
+                </li>
+                <li>
+                  <p class="date">2020年00月00日 更新</p>
+                  <a href="#" class="link">【コロナ対策応援企画】エアコンリフレッシュキャンペーン第2弾</a>
+                </li>
+                <li>
+                  <p class="date">2020年00月00日 更新</p>
+                  <a href="#" class="link">【コロナ対策応援企画】エアコンリフレッシュキャンペーン第2弾</a>
+                </li>
+                <li>
+                  <p class="date">2020年00月00日 更新</p>
+                  <a href="#" class="link">【コロナ対策応援企画】エアコンリフレッシュキャンペーン第2弾</a>
+                </li>
+              </ul>
+              <a href="#" class="top-news__btn btn">一覧をみる</a>
+            </div>
+            <!-- .top-news__item -->
+
+            <div class="top-news__item top-news__item--report">
+              <h3 class="top-news__ttl">REPORT!</h3>
+              <p class="top-news__copy">エアコンクリーニングレポート</p>
+              <ul>
+                <li>
+                  <p class="date">2020年00月00日 更新</p>
+                  <a href="#" class="link">他社から分解不能と断られたエアコンの洗浄</a>
+                </li>
+                <li>
+                  <p class="date">2020年00月00日 更新</p>
+                  <a href="#" class="link">他社から分解不能と断られたエアコンの洗浄</a>
+                </li>
+                <li>
+                  <p class="date">2020年00月00日 更新</p>
+                  <a href="#" class="link">他社から分解不能と断られたエアコンの洗浄</a>
+                </li>
+                <li>
+                  <p class="date">2020年00月00日 更新</p>
+                  <a href="#" class="link">他社から分解不能と断られたエアコンの洗浄</a>
+                </li>
+              </ul>
+              <a href="#" class="top-news__btn btn">一覧をみる</a>
+            </div>
+            <!-- .top-news__item -->
+          </div>
+          <!-- .top-news__list -->
+
+          <div class="top-news__connect">
+            <div class="item">
+              <a href="#">
+                <picture class="item-img">
+                  <img src="img/index/img_news_connect_01.png" alt="AlPHA CLEAN SYSTEM">
+                </picture>
+                <p class="item-txt">仙台エアコンレンジャーの運営アルファクリーンシステムの公式HPです。</p>
+              </a>
+            </div>
+            <div class="item">
+              <a href="#">
+                <picture class="item-img">
+                  <img src="img/index/img_news_connect_02.png" alt="FACEBOOK">
+                </picture>
+                <p class="item-txt">（※ ダミー）Facebookページでもエアコンクリーニング実績・事例を公開中！</p>
+              </a>
+            </div>
+            <div class="item">
+              <a href="#">
+                <picture class="item-img">
+                  <img src="img/index/img_news_connect_03.png" alt="YOUTUBE">
+                </picture>
+                <p class="item-txt">（※ ダミー）YouTubeでもエアコンクリーニング実績・事例を公開中！</p>
+              </a>
+            </div>
+            <div class="item">
+              <a href="#">
+                <picture class="item-img">
+                  <img src="img/index/img_news_connect_04.png" alt="Amebaブログ">
+                </picture>
+                <p class="item-txt">（※ ダミー）アメーバブログでもエアコンクリーニング実績・事例を公開中！</p>
+              </a>
+            </div>
+          </div>
+          <!-- .top-news__connect -->
+        </div>
+      </section>
+      <!-- .top-news -->
+
+      <section class="top-area">
+        <div class="inner">
+          <div class="top-area__heading">
+            <h2 class="top-area__ttl">エアコンクリーニング<br>対応エリア</h2>
+            <p class="top-area__copy">その他の地域の方もご相談ください！</p>
+          </div>
+          <ul class="top-area__list">
+            <li>仙台市青葉区</li>
+            <li>仙台市泉区</li>
+            <li>仙台市宮城野区</li>
+            <li>仙台市若林区</li>
+            <li>仙台市若林区</li>
+            <li>富谷市</li>
+            <li>多賀城市</li>
+            <li>利府町</li>
+            <li>塩釜市</li>
+            <li>名取市</li>
+            <li>岩沼市</li>
+            <li>亘理町</li>
+            <li>蔵王町</li>
+            <li>大河原市</li>
+            <li>柴田町</li>
+            <li>白石市</li>
+          </ul>
+        </div>
+      </section>
+      <!-- .top-area -->
+
+      <section class="top-inquiry">
+        <div class="inner">
+          <div class="top-inquiry__content">
+            <h2 class="top-inquiry__ttl">エアコンクリーニングのご予約・お問い合わせ</h2>
+            <p class="top-inquiry__copy">ご予約はお電話またはWEB予約をご利用ください！<br>お急ぎの方はお電話がおすすめです。</p>
+            <p class="top-inquiry__tel">Tel<span class="number">0223-22-0912</span></p>
+            <p class="top-inquiry__time">電話受付 9:00〜18:00（土日・祝を除く）</p>
+            <a href="#" class="top-inquiry__btn"><img src="img/btn_email_02.png" alt="メール予約・お問い合わせ"></a>
+          </div>
+        </div>
+      </section>
+      <!-- .top-inquiry -->
+
+      <section class="top-offer">
+        <div class="inner">
+          <div class="top-offer__heading">
+            <h2 class="top-offer__ttl">私たちがご提供するのは<br><span>ワンランク上のエアコンクリーニング</span>です。</h2>
+            <p class="top-offer__copy">違いがあるから選ばれています。<br>他店のエアコンクリーニングで納得できなかった方もご相談ください。</p>
+          </div>
+          <div class="top-offer__list">
+            <div class="top-offer__item">
+              <p class="item-number">01</p>
+              <h3 class="item-ttl">他社ではマネできない<br>独自の高い洗浄力</h3>
+              <picture class="item-img">
+                <img src="img/index/img_offer_01.jpg" alt="">
+              </picture>
+              <p class="item-txt">（※文章はダミーです）当社｢アルファクリーンシステム｣はエアコンクリーニングはもちろん、ハウスクリーニングやフロアクリーニングなど「建築物のクリーニングなら何でもお任せ！」の総合クリーニング会社です。宮城県岩沼市に本社を置き、企業としての規模は決して大きくありませんが、大手チェーン店にはない丁寧なサービス、便利屋さんではできない洗浄力で多くのお客様からご好評をいただいています。</p>
+            </div>
+            <!-- .top-offer__item -->
+            <div class="top-offer__item">
+              <p class="item-number">02</p>
+              <h3 class="item-ttl">子どもや高齢者にも<br>優しいクリーニング</h3>
+              <picture class="item-img">
+                <img src="img/index/img_offer_02.jpg" alt="">
+              </picture>
+              <p class="item-txt">（※文章はダミーです）当社｢アルファクリーンシステム｣はエアコンクリーニングはもちろん、ハウスクリーニングやフロアクリーニングなど「建築物のクリーニングなら何でもお任せ！」の総合クリーニング会社です。宮城県岩沼市に本社を置き、企業としての規模は決して大きくありませんが、大手チェーン店にはない丁寧なサービス、便利屋さんではできない洗浄力で多くのお客様からご好評をいただいています。</p>
+            </div>
+            <!-- .top-offer__item -->
+            <div class="top-offer__item">
+              <p class="item-number">03</p>
+              <h3 class="item-ttl">清潔感のある服装と<br>爽やかな対応</h3>
+              <picture class="item-img">
+                <img src="img/index/img_offer_03.jpg" alt="">
+              </picture>
+              <p class="item-txt">（※文章はダミーです）当社｢アルファクリーンシステム｣はエアコンクリーニングはもちろん、ハウスクリーニングやフロアクリーニングなど「建築物のクリーニングなら何でもお任せ！」の総合クリーニング会社です。宮城県岩沼市に本社を置き、企業としての規模は決して大きくありませんが、大手チェーン店にはない丁寧なサービス、便利屋さんではできない洗浄力で多くのお客様からご好評をいただいています。</p>
+            </div>
+            <!-- .top-offer__item -->
+          </div>
+          <!-- .top-offer__list -->
+          <a href="#" class="top-offer__btn btn">洗浄力のヒミツ</a>
+        </div>
+      </section>
+      <!-- .top-offer -->
+
     </article>
     <!-- article -->
-    
+
     <?php include 'common/footer.php'; ?>
   </div>
   <!-- wrapper -->
