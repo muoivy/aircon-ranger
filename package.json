@@ -1,0 +1,40 @@
+{
+  "name": "ehrlich",
+  "version": "1.0.0",
+  "description": "",
+  "main": "gulpfile.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=development gulp",
+    "build": "cross-env NODE_ENV=production gulp build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muoivy/Front-End-Workflow.git"
+  },
+  "author": "Tran Muoi Vy",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://gitlab.com/muoivy/ehrlich/issues"
+  },
+  "homepage": "https://gitlab.com/muoivy/ehrlich#readme",
+  "devDependencies": {
+    "browser-sync": "^2.26.13",
+    "browsersync-ssi": "^0.2.4",
+    "cross-env": "^7.0.2",
+    "del": "^6.0.0",
+    "gulp": "^4.0.2",
+    "gulp-concat": "^2.6.1",
+    "gulp-connect-php": "^1.0.3",
+    "gulp-html-ssi": "0.0.92",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-noop": "^1.0.1",
+    "gulp-notify": "^3.2.0",
+    "gulp-pleeease": "^2.0.2",
+    "gulp-plumber": "^1.2.1",
+    "gulp-sass": "^4.1.0",
+    "gulp-sass-glob": "^1.1.0",
+    "gulp-sourcemaps": "^2.6.5",
+    "gulp-uglify": "^3.0.2",
+    "gulp-wait": "0.0.2"
+  }
+}

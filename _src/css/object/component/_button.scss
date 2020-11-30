@@ -1,0 +1,26 @@
+// -----------------------------------------------------------------
+// Button
+// -----------------------------------------------------------------
+.btn {
+	display: block;
+	width: 260px;
+	line-height: 58px;
+	background: #feda24;
+	border: 1px solid #000;
+	border-radius: 30px;
+	font-size: 18px;
+	font-weight: 700;
+	position: relative;
+	margin: auto;
+	text-align: center;
+	&:after {
+		content: '';
+		width: 19px;
+		height: 27px;
+		background: url('../img/icon_arrow_02.svg') no-repeat center center / contain;
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		right: 18px;
+	}
+}
