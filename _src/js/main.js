@@ -24,10 +24,9 @@
     	$('.top-mainvisual__slider').slick({
     		autoplay: true,
     		infinite: true,
-    		arrows: false,
+    		arrows: true,
     		centerMode: true,
     		variableWidth: true,
-    		//autoplaySpeed: 2000,
 		  });
     }
 
@@ -54,10 +53,11 @@
     $(function() {
 
     	window.addEventListener('orientationchange', function() {
+    		$('.top-mainvisual__slider').slick('resize');
 			});
 
 			window.addEventListener('resize', function() {
-			 	
+			 	$('.top-mainvisual__slider').slick('resize');
 			});
     	$.fatNav();
     	//headerFixed();

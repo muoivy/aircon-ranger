@@ -23,4 +23,19 @@
 		transform: translateY(-50%);
 		right: 18px;
 	}
+	&:hover {
+		background: #fff;
+		border-color: $primary_color;
+	}
+	@include sp() {
+		width: vw(210);
+		line-height: vw(48);
+		font-size: vw(14);
+		border-radius: vw(24);
+		&:after {
+			width: vw(12);
+			height: vw(18);
+			right: vw(17);
+		}
+	}
 }

@@ -44,7 +44,8 @@
 
   // File Sources
   const sources = {
-    html: `${dirs.src}/**/*.php`,
+    html: `${dirs.src}/**/*.html`,
+    php: `${dirs.src}/**/*.php`,
     styles: `${dirs.src}/css`,
     scripts: `${dirs.src}/js`,
     image: `${dirs.src}/**/*.{png,jpg,gif,svg}`,
@@ -134,6 +135,9 @@
 
     // Html changes
     watch(sources.html, serverReload);
+
+    // Php changes
+    watch(sources.php, serverReload);
 
     done();
   }

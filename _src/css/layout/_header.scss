@@ -2,15 +2,35 @@
 // Header
 // -----------------------------------------------------------------
 .header {
+	.inner {
+		@include sp() {
+			width: 100%;
+		}
+	}
 	&-top {
 		position: relative;
 		background: #000;
+		@include sp() {
+			height: vw(15);
+			&:before {
+				content: '';
+				width: vw(80);
+				height: 100%;
+				background: $primary_color;
+				position: absolute;
+				top: 0;
+				left: 0;
+			}
+		}
 		&__logo {
 			position: absolute;
 			top: 0;
 			left: 0;
 			width: 140px;
 			z-index: 2;
+			@include sp() {
+				display: none;
+			}
 		}
 		&__text {
 			height: 45px;
@@ -50,39 +70,76 @@
 					font-size: 26px;
 				}
 			}
+			@include sp() {
+				display: none;
+			}
 		}
 	}
 	&-main {
 		display: flex;
 		justify-content: space-between;
-		padding: 23px 0;
+		padding: 13px 0 23px;
+		@include sp() {
+			padding: vw(15) 0 vw(20);
+		}
 		&__left {
 			display: flex;
 			align-items: center;
 		}
 		&__logo {
 			width: 432px;
-			margin-right: 25px;
+			margin-right: 28px;
 			&--txt {
 				display: block;
 				font-size: 21px;
 				color: $primary_color;
 				font-weight: 900;
-				letter-spacing: 0.04em;
+				letter-spacing: .01em;
 				text-align: center;
-				margin-top: 7px;
+				margin-top: 15px;
+				line-height: 1;
+			}
+			@include sp() {
+				width: vw(230);
+				margin-right: 0;
+				line-height: 1;
+				margin-left: vw(13);
+				&--txt {
+					font-size: vw(12);
+					margin-top: vw(6);
+					letter-spacing: -.01em;
+				}
 			}
 		}
 		&__alpha {
 			width: 247px;
+			@include sp() {
+				display: none;
+			}
 		}
 		&__btn {
 			width: 230px;
+			margin-top: 8px;
+			border: 1px solid #000;
+			border-radius: 7px;
+			box-shadow: 0 4px #000;
+			transition-duration: .1s;
+			&:hover {
+				box-shadow: 0 2px #000;
+				transform: translateY(2px);
+				opacity: .8;
+			}
+			@include sp() {
+				display: none;
+			}
 		}
 	}
 
 	&-nav {
-		margin-bottom: 20px;
+		margin-bottom: 21px;
+		@include sp() {
+			margin: 0 vw(5) vw(10);
+		}
 		&__list {
 			display: flex;
 			justify-content: space-between;
@@ -113,6 +170,26 @@
 					}
 				}
 			}
+			@include sp() {
+				overflow: auto;
+  			white-space: nowrap;
+				li {
+					width: calc(100% / 4);
+					border-right: vw(1) solid $primary_color;
+					&:last-child {
+						border-right: none;
+					}
+					&:after {
+						content: none;
+					}
+					> a {
+						font-size: vw(13);
+						text-align: center;
+						line-height: 1.30769231;
+						padding: vw(3) 0;
+					}
+				}
+			}
 		}
 	}
 }
@@ -124,7 +201,11 @@
 	width: 80px;
 	height: 80px;
 	background: url('../img/btn_hamburger.svg') no-repeat center center / contain;
-	z-index: 10000
+	z-index: 10000;
+	@include sp() {
+		width: vw(65);
+		height: vw(65);
+	}
 }
 
 .fat-nav {
@@ -147,6 +228,11 @@
     margin: auto;
     color: #000;
     padding: 86px 0 70px;
+    @include sp() {
+    	width: auto;
+    	padding: vw(43) 0 vw(35);
+    	margin: 0 vw(20);
+    }
 	}
 	&.active {
 		transform: scale(1);
@@ -157,6 +243,10 @@
 		font-weight: 700;
 		color: $primary_color;
 		margin-bottom: 33px;
+		@include sp() {
+			font-size: vw(27);
+			margin-bottom: vw(16);
+		}
 	}
 	&__list {
     margin: 0 0 46px;
@@ -180,6 +270,19 @@
 	    	display: block;
 	    }
     }
+    @include sp() {
+    	margin: 0 0 vw(23);
+    	li {
+    		width: 100%;
+    		font-size: vw(14);
+    		&:nth-child(11) {
+    			border-bottom: 1px solid $primary_color;
+    		}
+    		a {
+    			padding: vw(11) 0;
+    		}
+    	}
+    }
 	}
 	&__tel {
 		color: $primary_color;
@@ -187,9 +290,17 @@
 		font-weight: 900;
 		text-align: center;
 		margin-bottom: 15px;
+		line-height: 1;
 		span {
 			font-size: 50px;
 			margin-left: 10px;
+		}
+		@include sp() {
+			font-size: vw(21);
+			margin-bottom: vw(10);
+			span {
+				font-size: vw(32);
+			}
 		}
 	}
 	&__txt {
@@ -197,9 +308,25 @@
 		font-size: 17px;
 		font-weight: 700;
 		margin-bottom: 27px;
+		@include sp() {
+			font-size: vw(12);
+		}
 	}
 	&__btn {
 		width: 400px;
 		margin: auto;
+		border: 1px solid #000;
+		border-radius: 7px;
+		box-shadow: 0 4px #000;
+		overflow: hidden;
+		transition-duration: .1s;
+		&:hover {
+			box-shadow: 0 2px #000;
+			transform: translateY(2px);
+			opacity: .8;
+		}
+		@include sp() {
+			width: vw(250);
+		}
 	}
 }
