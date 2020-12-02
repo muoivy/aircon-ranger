@@ -52,6 +52,17 @@
 
     $(function() {
 
+    	$('.c-box-price .item-price').matchHeight();
+    	$('.c-box-price .item-text').matchHeight();
+
+    	//Scroll Top
+      $('.js-scrollUp').click(function () {
+        $("html, body").animate({
+          scrollTop: 0
+        }, 600);
+        return false;
+      });
+
     	window.addEventListener('orientationchange', function() {
     		$('.top-mainvisual__slider').slick('resize');
 			});

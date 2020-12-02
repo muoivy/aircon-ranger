@@ -113,3 +113,24 @@
 		}
 	}
 }
+
+.page-scroll-top {
+	background: #f2f2f2;
+	text-align: center;
+	padding: 18px 0;
+	a {
+		width: 37px;
+		height: 18px;
+		display: inline-block;
+		img {
+			vertical-align: top;
+		}
+	}
+	@include sp() {
+		padding: vw(14) 0 vw(10);
+		a {
+			width: vw(25);
+			height: vw(14);
+		}
+	}
+}
