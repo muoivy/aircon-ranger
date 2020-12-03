@@ -361,6 +361,7 @@
 		}
 		.item-box {
 			border: 1px solid #000;
+			background: #fff;
 		}
 		.item-ttl {
 			background: $primary_color;
@@ -381,13 +382,14 @@
 		  justify-content: center;
 		  align-items: center;
 		  flex-direction: column;
-		  background: #fff;
 			.number {
 				font-family: 'Barlow Condensed', sans-serif;
 				font-size: 76px;
 				color: $primary_color;
 				line-height: 1;
 				margin-right: 5px;
+				transform: translateX(15px) scale(.78, 1);
+				display: inline-block;
 			}
 			.yen {
 				font-size: 25px;
@@ -425,7 +427,6 @@
 			color: $primary_color;
 		}
 		.item-text {
-			background: #fff;
 			padding: 25px 35px 36px;
 			font-size: 16px;
 			line-height: 1.5;

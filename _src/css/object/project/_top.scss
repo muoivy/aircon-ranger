@@ -340,6 +340,8 @@
 			text-align: center;
 			display: inline-block;
 			margin-bottom: 15px;
+			position: relative;
+			transform: scale(0.78, 1);
 			&-num {
 				font-family: 'Barlow Condensed', sans-serif;
 				font-size: 110px;
@@ -351,17 +353,19 @@
 				font-size: 30px;
 				font-weight: 700;
 				position: relative;
-				margin-left: 6px;
+				margin-left: 15px;
 			  display: inline-block;
 			  text-align: left;
+			  transform: scale(1.22, 1);
 			}
 			&-tax {
 				font-size: 17px;
 				font-weight: 700;
 				position: absolute;
-				bottom: 37px;
-				width: calc(100% + 40px);
-  			right: -30px;
+				bottom: 40px;
+				width: 80px;
+  			left: -4px;
+  			transform: scale(1.22, 1);
 			}
 			@include sp() {
 				margin-bottom: vw(7);
@@ -370,12 +374,12 @@
 				}
 				&-yen {
 					font-size: vw(19);
+					margin-left: vw(8);
 				}
 				&-tax {
 					font-size: vw(11);
 					bottom: vw(24);
-					right: auto;
-					left: vw(-7);
+					left: vw(-3);
 					width: vw(45);
 				}
 			}
@@ -526,7 +530,10 @@
 	&__item {
 		width: 500px;
     &:last-child {
-      .box-ttl01,
+      .box-ttl01 {
+      	color: #22B573;
+      	background: #d1f0e2;
+      }
       .box-ttl02 {
         color: #22B573;
       }

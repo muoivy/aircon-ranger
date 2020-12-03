@@ -70,10 +70,10 @@
       },
       opacity: true,
       pseudoElements: false,
-      //minifier: false,
-      // minifier: {
-      //   removeAllComments: true,
-      // }
+      minifier: true,
+      minifier: {
+        removeAllComments: true,
+      }
     }))
     .pipe(sourcemaps ? sourcemaps.write() : noop())
     .pipe(notify('Complete Sass'))
