@@ -2,8 +2,8 @@
 // Button
 // -----------------------------------------------------------------
 .btn {
-	display: block;
-	width: 260px;
+	display: inline-block;
+	min-width: 260px;
 	line-height: 58px;
 	background: #feda24;
 	border: 1px solid #000;
@@ -13,6 +13,7 @@
 	position: relative;
 	margin: auto;
 	text-align: center;
+	padding: 0 46px 0 32px;
 	&:after {
 		content: '';
 		width: 19px;
@@ -28,10 +29,11 @@
 		border-color: $primary_color;
 	}
 	@include sp() {
-		width: vw(210);
+		min-width: vw(210);
 		line-height: vw(48);
 		font-size: vw(14);
 		border-radius: vw(24);
+		padding: 0 vw(46) 0 vw(32);
 		&:after {
 			width: vw(12);
 			height: vw(18);

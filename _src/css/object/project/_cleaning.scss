@@ -1,0 +1,65 @@
+// -----------------------------------------------------------------
+// Cleaning
+// -----------------------------------------------------------------
+.cleaning-heading__five {
+	font-size: 35px;
+	line-height: 1.71428571;
+	font-weight: 900;
+	@include sp() {
+		font-size: vw(22);
+	}
+}
+
+.cleaning-item {
+	margin: 0 0 85px;
+	&__ttl {
+		margin-bottom: 35px;
+	}
+	&__head {
+		text-align: center;
+		font-size: 28px;
+		font-weight: 900;
+		line-height: 1.78571429;
+		margin-bottom: 40px;
+	}
+	&__box {
+		display: flex;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		font-size: 17px;
+		line-height: 2;
+		&--left {
+			width: 528px;
+			margin-top: -8px;
+		}
+		&--right {
+			width: 485px;
+		}
+		p {
+
+		}
+	}
+	&__btn {
+		margin-top: 43px;
+	}
+	@include sp() {
+		margin: 0 0 vw(50);
+		&__ttl {
+			margin-bottom: vw(20);
+		}
+		&__head {
+			font-size: vw(16);
+			margin-bottom: vw(20);
+		}
+		&__box {
+			font-size: vw(14);
+			&--left {
+				width: 100%;
+				margin: 0 0 vw(20);
+			}
+			&--right {
+				width: 100%;
+			}
+		}
+	}
+}

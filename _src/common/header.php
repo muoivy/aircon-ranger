@@ -1,6 +1,6 @@
   <header id="header" class="header">
     <div class="header-top">
-      <div class="header-top__logo"><img src="img/logo_top.svg" alt="SENDAI AIRCON RANGER"></div>
+      <div class="header-top__logo"><img src="<?php echo $path; ?>img/logo_top.svg" alt="SENDAI AIRCON RANGER"></div>
       <div class="inner">
         <div class="header-top__text">
           <div class="header-top__text--left">
@@ -17,19 +17,19 @@
     <div class="inner">
       <div class="header-main">
         <div class="header-main__left">
-          <h1 class="header-main__logo"><img src="img/logo_main.svg" alt="SENDAI AIRCON RANGER"><span class="header-main__logo--txt">極上エアコン洗浄 仙台エアコンレンジャー</span></h1>
-          <div class="header-main__alpha"><img src="img/logo_alpha.png" alt="運営会社 ALPHA"></div>
+          <h1 class="header-main__logo"><img src="<?php echo $path; ?>img/logo_main.svg" alt="SENDAI AIRCON RANGER"><span class="header-main__logo--txt">極上エアコン洗浄 仙台エアコンレンジャー</span></h1>
+          <div class="header-main__alpha"><img src="<?php echo $path; ?>img/logo_alpha.png" alt="運営会社 ALPHA"></div>
         </div>
-        <div class="header-main__btn"><a href="#"><img src="img/btn_email_01.png" alt="メール予約・お問い合わせ"></a></div>
+        <div class="header-main__btn"><a href="#"><img src="<?php echo $path; ?>img/btn_email_01.png" alt="メール予約・お問い合わせ"></a></div>
       </div>
 
       <div class="fat-nav">
         <div class="fat-nav__inner">
           <h2 class="fat-nav__ttl">MENU</h2>
           <ul class="fat-nav__list">
-            <li><a href="#">HOME</a></li>
-            <li><a href="#">洗浄力のヒミツ</a></li>
-            <li><a href="#">メニュー・料金</a></li>
+            <li><a href="<?php echo $path; ?>">HOME</a></li>
+            <li><a href="<?php echo $path; ?>cleaning/">5つのこだわり</a></li>
+            <li><a href="<?php echo $path; ?>price/">メニュー・料金</a></li>
             <li><a href="#">お掃除機能付きエアコン</a></li>
             <li><a href="#">作業の流れ・ビフオーアフター</a></li>
             <li><a href="#">よくある質問</a></li>
@@ -42,15 +42,15 @@
           </ul>
           <p class="fat-nav__tel"><a href="tel:0223-22-0912">Tel<span>0223-22-0912</span></a></p>
           <p class="fat-nav__txt">電話受付 9:00〜18:00（土日・祝を除く） </p>
-          <div class="fat-nav__btn"><a href="#"><img src="img/btn_email_02.png" alt="メール予約・お問い合わせ"></a></div>
+          <div class="fat-nav__btn"><a href="#"><img src="<?php echo $path; ?>img/btn_email_02.png" alt="メール予約・お問い合わせ"></a></div>
         </div>
       </div>
 
       <nav class="header-nav">
         <ul class="header-nav__list is-pc">
-          <li><a href="#">HOME</a></li>
-          <li><a href="#">洗浄力のヒミツ</a></li>
-          <li><a href="#">メニュー・料金</a></li>
+          <li><a href="<?php echo $path; ?>">HOME</a></li>
+          <li><a href="<?php echo $path; ?>cleaning/">5つのこだわり</a></li>
+          <li><a href="<?php echo $path; ?>price/">メニュー・料金</a></li>
           <li><a href="#">作業の流れ</a></li>
           <li><a href="#">よくある質問</a></li>
           <li><a href="#">お客様の声</a></li>

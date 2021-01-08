@@ -311,6 +311,7 @@
 			line-height: 1.5862069;
 			color: #fff;
 			padding: 17px 0;
+			font-weight: 900;
 			@include sp() {
 				font-size: vw(20);
 				padding: vw(9) 0;
@@ -328,7 +329,7 @@
 			background: $primary_color;
 			font-size: 23px;
 			color: #ffff00;
-			font-weight: 700;
+			font-weight: 900;
 			text-align: center;
 			padding: 3px 0;
 			@include sp() {
@@ -385,7 +386,6 @@
 			}
 		}
 		.item-btn {
-			display: block;
 			margin: 0 auto 18px;
 			@include sp() {
 				margin: 0 auto vw(18);
