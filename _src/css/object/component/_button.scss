@@ -28,6 +28,9 @@
 		background: #fff;
 		border-color: $primary_color;
 	}
+  &-350 {
+    min-width: 350px;
+  }
 	@include sp() {
 		min-width: vw(210);
 		line-height: vw(48);
@@ -39,5 +42,8 @@
 			height: vw(18);
 			right: vw(17);
 		}
+    &-350 {
+      min-width: 100%;
+    }
 	}
 }

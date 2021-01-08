@@ -41,6 +41,7 @@
 	}
 	&__btn {
 		margin-top: 43px;
+    text-align: center;
 	}
 	@include sp() {
 		margin: 0 0 vw(50);
