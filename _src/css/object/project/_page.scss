@@ -64,7 +64,7 @@
 	word-break: break-all;
 	padding-bottom: 100px;
 	@include sp() {
-		padding-bottom: vw(60);
+		padding-bottom: vw(50);
 	}
 }
 
@@ -152,6 +152,12 @@
 	&--red {
 		color: $primary_color;
 	}
+  &--blue {
+    color: #356EB8;
+  }
+  &--green {
+    color: #22B573;
+  }
 	@include sp() {
 		font-size: vw(12);
 		&--note {

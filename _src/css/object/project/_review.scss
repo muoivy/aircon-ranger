@@ -1,0 +1,39 @@
+// -----------------------------------------------------------------
+// Review
+// -----------------------------------------------------------------
+.review-box {
+  margin-bottom: 100px;
+  &:last-child {
+    margin-bottom: 0;
+  }
+  &__ttl {
+    margin-bottom: 53px;
+  }
+  &__inner {
+    padding: 0 75px;
+  }
+  &__image {
+    width: 600px;
+    margin: 0 auto 45px;
+  }
+  p {
+    font-size: 17px;
+    line-height: 2;
+  }
+  @include sp() {
+    margin-bottom: vw(50);
+    &__ttl {
+      margin-bottom: vw(25);
+    }
+    &__inner {
+      padding: 0;
+    }
+    &__image {
+      width: 100%;
+      margin: 0 auto vw(25);
+    }
+    p {
+      font-size: vw(12);
+    }
+  }
+}

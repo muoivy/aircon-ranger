@@ -38,7 +38,7 @@
             <li><a href="#">ご依頼・お問い合わせ</a></li>
             <li><a href="#">新着情報・キャンペーン</a></li>
             <li><a href="#">エアコンクリーニングレポート</a></li>
-            <li><a href="#">クチコミサイトからの完全撤退</a></li>
+            <li><a href="<?php echo $path; ?>review/">クチコミサイトからの完全撤退</a></li>
           </ul>
           <p class="fat-nav__tel"><a href="tel:0223-22-0912">Tel<span>0223-22-0912</span></a></p>
           <p class="fat-nav__txt">電話受付 9:00〜18:00（土日・祝を除く） </p>
