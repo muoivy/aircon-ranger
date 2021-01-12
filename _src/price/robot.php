@@ -66,7 +66,7 @@
 
           <div class="price-content">
             <h3 class="price-content__ttl">お掃除機能付きエアコン<br><span class="c-text--red">「完全分解・極上洗浄プラン！」</span></h3>
-            <h4 class="price-content__ttl02">必ずお掃除ロボットを「完全分解」してから<br>クリーニングを行います。</h4>
+            <h4 class="price-content__ttl02">必ずお掃除ロボットを<br class="is-sp">「完全分解」してから<br>クリーニングを行います。</h4>
             <p class="mb-25">お掃除機能付きエアコンは、通常のエアコンと比べて非常に複雑な構造になっています。精密部品の取り外しや取り付けもリスクが高いため作業時間と料金が約2倍になります（これはどの業者でも同程度の相場です）。あらかじめご理解のほどお願いします。</p>
             <div class="price-content__costs">
               <h3 class="ttl-bg">出張費・交通費込み</h3>
@@ -154,7 +154,7 @@
                 </div>
               </div>
               <h3 class="box-info__ttl02">お掃除機能って、何を掃除しているの？</h3>
-              <h4 class="price-content__ttl02"><span class="c-text--red">大半は、フィルターを掃除しているだけ。</span><br>では、エアコン内部の掃除は…？</h4>
+              <h4 class="price-content__ttl02"><span class="c-text--red">大半は、フィルターを掃除<br class="is-sp">しているだけ。</span><br>では、エアコン内部の掃除は…？</h4>
               <p>実際に大半のお掃除機能付きエアコンが掃除しているのは「フィルター」だけ。確かにフィルターはキレイになりますが、エアコン内部まで掃除してくれる機能ではありません。ということは…？<br>一見キレイに見えても、内部を開けてみると…カビやホコリがびっしり！ということも少なくありません。これがエアコンの嫌なニオイや体調不良・アレルギーなどの原因になっているのです。</p>
               <div class="box-info__image">
                 <div class="box-info__image--item">
@@ -175,7 +175,7 @@
             <div class="box-info">
               <h2 class="c-heading--h2 box-info__ttl mt-90 mt-45--sp">お掃除機能付きエアコン全メーカー対応！</h2>
               <h3 class="box-info__head">お掃除機能付きエアコンの<br><span class="c-text--red">クリーニングは断られる…？</span></h3>
-              <h4 class="price-content__ttl02">大人気のお掃除機能付きエアコンですが、<br>「クリーニングが断られる」という問題が急増しています。</h4>
+              <h4 class="price-content__ttl02">大人気のお掃除機能付き<br class="is-sp">エアコンですが、<br>「クリーニングが断られる」という問題が急増しています。</h4>
               <div class="box-info__wrap">
                 <div class="box-info__wrap--text">
                   <p>お掃除機能付きエアコンのクリーニングを依頼した時、他社で断られた経験はありませんか？ひどい時は、エアコンを購入した家電量販店に相談しても「ウチではできません」と言われる始末…。<br>その理由は、お掃除機能付きエアコン通常のエアコンと比べて精密機械を多く使っているため、パーツの取り外しや取り付けが非常に難しいこと。技術力のない人間が安易に分解してしまうと二度と戻せなくなってしまいます。<br>お掃除機能付きエアコンのクリーニングは、残念ながら「クリーニング会社に嫌われるエアコンNo.1」と言っても過言ではありません。</p>

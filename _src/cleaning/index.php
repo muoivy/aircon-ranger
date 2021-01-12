@@ -57,8 +57,8 @@
         <div class="inner">
 
           <div class="page-heading">
-            <h3 class="page-heading__ttl"><span class="c-text--red">プロ集団による、ハイクオリティな</span><br>エアコンクリーニング！</h3>
-            <p class="page-heading__copy">ただエアコンをキレイにすれば良いというわけではありません。<br>本当に必要なのは<span class="c-text--red">「空気環境を改善する」</span>こと。<br>仙台エアコンレンジャー独自のエアコン洗浄技術をご提供します。</p>
+            <h3 class="page-heading__ttl"><span class="c-text--red">プロ集団による、<br class="is-sp">ハイクオリティな</span><br>エアコンクリーニング！</h3>
+            <p class="page-heading__copy">ただエアコンをキレイにすれば良いというわけではありません。<br>本当に必要なのは<br class="is-sp"><span class="c-text--red">「空気環境を改善する」</span>こと。<br>仙台エアコンレンジャー独自のエアコン洗浄技術をご提供します。</p>
             <figure class="page-heading__image"><img src="../img/cleaning/img_cleaning_01.jpg" alt=""></figure>
             <h4 class="cleaning-heading__five">他社にはマネできない<br><span class="c-text--red">洗浄力5つのヒミツ</span></h4>
           </div>

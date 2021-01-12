@@ -57,8 +57,8 @@
           <li><a href="#">店舗案内・アクセス</a></li>
         </ul>
         <ul class="header-nav__list is-sp">
-          <li><a href="#">洗浄力の<br>ヒミツ</a></li>
-          <li><a href="#">メニュー<br>料金</a></li>
+          <li><a href="<?php echo $path; ?>cleaning/">5つの<br>こだわり</a></li>
+          <li><a href="<?php echo $path; ?>price/">メニュー<br>料金</a></li>
           <li><a href="#">作業の<br>流れ</a></li>
           <li><a href="#">よくある<br>質問</a></li>
           <!-- <li><a href="#">お客様の声</a></li>

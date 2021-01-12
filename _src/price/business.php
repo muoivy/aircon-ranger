@@ -58,14 +58,14 @@
         <div class="inner">
 
           <div class="page-heading mb-30">
-            <h3 class="page-heading__ttl mb-20"><span class="c-text--blue">企業・店舗様より多数ご依頼！</span><br>業務用エアコン洗浄のプロショップ</h3>
-            <p class="page-heading__copy mb-30">ワンランク上の業務用エアコンクリーニング！<br>ご予算・作業時間帯・対応時期など柔軟に対応します。</p>
+            <h3 class="page-heading__ttl mb-20"><span class="c-text--blue">企業・店舗様より<br class="is-sp">多数ご依頼！</span><br>業務用エアコン洗浄の<br class="is-sp">プロショップ</h3>
+            <p class="page-heading__copy mb-30">ワンランク上の業務用エ<br class="is-sp">アコンクリーニング！<br>ご予算・作業時間帯・対応時期など柔軟に対応します。</p>
             <figure class="page-heading__image mb-0"><img src="../img/price/business/img_business_01.jpg" alt=""></figure>
           </div>
           <!-- .page-heading -->
 
           <div class="price-content">
-            <h3 class="price-content__ttl">業務用エアコンは「完全分解」洗浄しないと<br><span class="c-text--blue">ニオイや汚れの元は消えません！</span></h3>
+            <h3 class="price-content__ttl">業務用エアコンは「完全分解」洗浄しないと<br><span class="c-text--blue">ニオイや汚れの<br class="is-sp">元は消えません！</span></h3>
             <div class="box-info__wrap">
               <div class="box-info__wrap--text">
                 <p>一見汚れていないように見える業務用エアコンも、フタを開けて分解し、高圧洗浄で汚れを落とすと「真っ黒な水」が出てきます。<br>業務用エアコンは自分たちで掃除しようとしても、目に見える部分を拭く程度しかできません。本当の汚れや臭いはエアコンの奥にあるため、残念ながらほとんど効果はありません。<br>仙台エアコンレンジャーでは、企業様・店舗様から多数の業務用エアコンクリーニングのご依頼をいただいています。ご予算や作業規模、対応時期など柔軟に対応します。是非一度、プロによるエアコン洗浄クリーニングをお試しください。</p>

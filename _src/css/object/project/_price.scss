@@ -37,6 +37,7 @@
     @include sp() {
       font-size: vw(20);
       margin-bottom: vw(15);
+      letter-spacing: -0.05em;
     }
 	}
   &__ttl02 {
@@ -75,7 +76,7 @@
 	  -webkit-transform: scale(.78,1);
 	  transform: scale(.78,1);
 	  margin-bottom: 15px;
-	  margin-top: -15px;
+	  margin-top: -12px;
 		&-num {
 			font-family: Barlow Condensed,sans-serif;
 		  font-size: 110px;
@@ -312,6 +313,7 @@
       @include sp() {
         font-size: vw(20);
         margin-top: vw(20);
+        letter-spacing: -0.06em;
       }
     }
     &__ttl02 {
@@ -437,7 +439,7 @@
   &__time {
     font-size: 17px;
     font-weight: 700;
-    margin-bottom: 35px;
+    margin-bottom: 30px;
     @include sp() {
       font-size: vw(13);
       margin-bottom: vw(17);

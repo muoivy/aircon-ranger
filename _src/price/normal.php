@@ -54,13 +54,13 @@
       </div>
       <!-- .page-breadcrumb -->
 
-      <section class="page-content">
+      <section class="page-content pb-0 pb-50--sp">
         <div class="inner">
 
-          <div class="page-heading">
-            <h3 class="page-heading__ttl"><span class="c-text--red">全国No.1に輝いたプロの技で</span><br>分解・高圧洗浄・除菌クリーニング！</h3>
-            <p class="page-heading__copy">年間1,500台以上、エアコンクリーニングのプロショップ！<br>ワンランク上の極上エアコン洗浄をご提供します。</p>
-            <figure class="page-heading__image"><img src="../img/price/normal/img_normal_01.jpg" alt=""></figure>
+          <div class="page-heading mb-30">
+            <h3 class="page-heading__ttl mb-20"><span class="c-text--red">全国No.1に輝いたプロの技で</span><br>分解・高圧洗浄・除菌クリーニング！</h3>
+            <p class="page-heading__copy mb-30">年間1,500台以上、エアコンクリーニングのプロショップ！<br>ワンランク上の極上エアコン洗浄をご提供します。</p>
+            <figure class="page-heading__image mb-0"><img src="../img/price/normal/img_normal_01.jpg" alt=""></figure>
           </div>
           <!-- .page-heading -->
 

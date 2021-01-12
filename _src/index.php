@@ -125,7 +125,7 @@
               <div class="item-content">
                 <p class="item-txt01">出張費・交通費込み／追加料金なし</p>
                 <p class="item-price"><span class="item-price-num price-scale">9,000</span><span class="item-price-yen">円<span class="item-price-tax">（税抜）</span></span></p>
-                <a href="#" class="item-btn btn">詳しくはこちら</a>
+                <a href="/price/normal.php" class="item-btn btn">詳しくはこちら</a>
                 <p class="item-text">当社のエアコンクリーニングは徹底分解洗浄！洗浄のプロによるエアコンクリーニングをその目で確認してください。エアコンの汚れがひどくても追加料金は発生しません。</p>
               </div>
             </div>
@@ -137,7 +137,7 @@
               <div class="item-content">
                 <p class="item-txt01">出張費・交通費込み</p>
                 <p class="item-price"><span class="item-price-num">18,000</span><span class="item-price-yen">円〜<span class="item-price-tax">（税抜）</span></span></p>
-                <a href="#" class="item-btn btn">詳しくはこちら</a>
+                <a href="/price/robot.php" class="item-btn btn">詳しくはこちら</a>
                 <p class="item-text">お掃除機能付きエアコンのクリーニングは全機種対応！他店で分解できない・洗浄できないと言われたエアコンクリーニングもおまかせください。</p>
               </div>
             </div>
@@ -191,7 +191,7 @@
                 <div class="box-content">
                   <h3 class="box-ttl02">業務用エアコン洗浄<br>お見積り歓迎！</h3>
                   <div class="u-align-c">
-                    <a href="#" class="box-btn btn">詳しくはこちら</a>
+                    <a href="/price/business.php" class="box-btn btn">詳しくはこちら</a>
                   </div>
                   <p class="box-txt">（※ 文章はダミーです）当社のエアコンクリーニングは徹底分解洗浄！洗浄のプロによるエアコンクリーニングをその目で確認してください。</p>
                 </div>
@@ -211,7 +211,7 @@
                 <div class="box-content">
                   <h3 class="box-ttl02">水漏れ、においなど…<br>エアコントラブル<br class="is-sp">を解決！</h3>
                   <div class="u-align-c">
-                    <a href="#" class="box-btn btn">詳しくはこちら</a>
+                    <a href="/price/maintenance.php" class="box-btn btn">詳しくはこちら</a>
                   </div>
                   <p class="box-txt">（※ 文章はダミーです）当社のエアコンクリーニングは徹底分解洗浄！洗浄のプロによるエアコンクリーニングをその目で確認してください。</p>
                 </div>

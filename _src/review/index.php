@@ -56,7 +56,7 @@
       <section class="page-content">
         <div class="inner">
 
-          <div class="page-heading mb-80">
+          <div class="page-heading mb-80 mb-40--sp">
             <h3 class="page-heading__ttl"><span class="c-text--red">クチコミサイト</span>から<br>撤退した理由</h3>
           </div>
           <!-- .page-heading -->
