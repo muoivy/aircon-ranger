@@ -6,7 +6,7 @@
 	min-width: 260px;
 	line-height: 58px;
 	background: #feda24;
-	border: 1px solid #000;
+	border: 2px solid #000;
 	border-radius: 30px;
 	font-size: 18px;
 	font-weight: 700;
@@ -36,6 +36,7 @@
 		line-height: vw(48);
 		font-size: vw(12);
 		border-radius: vw(24);
+		border-width: vw(2); 
 		padding: 0;
 		&:after {
 			width: vw(12);

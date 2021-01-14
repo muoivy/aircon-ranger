@@ -53,7 +53,7 @@
       </div>
       <!-- .page-breadcrumb -->
 
-      <section class="page-content">
+      <section class="page-content pb-0">
         <div class="inner">
 
           <div class="page-heading">
@@ -104,7 +104,7 @@
               </div>
             </div>
             <div class="cleaning-item__btn">
-              <a href="#" class="btn">詳しくはこちら</a>
+              <a href="../price/robot.php" class="btn">詳しくはこちら</a>
             </div>
           </div>
           <!-- .cleaning-item -->
@@ -135,7 +135,7 @@
               </div>
             </div>
             <div class="cleaning-item__btn">
-              <a href="#" class="btn">詳しくはこちら</a>
+              <a href="../review/" class="btn">詳しくはこちら</a>
             </div>
           </div>
           <!-- .cleaning-item -->

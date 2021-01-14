@@ -25,6 +25,30 @@
 	.top-service__box .box-txt {
 		font-weight: 700;
 	}
+  .item-img,
+  .box-img {
+    overflow: hidden;
+  }
+  img {
+    transition: all .3s;    
+  }
+  .link {
+    display: block;
+    &:hover {
+      opacity: .8;
+      img {
+        transform: scale(1.07);
+      }
+    }
+  }
+  @include sp() {
+    .top-clean__item .item-txt01 {
+      margin-top: vw(11);
+    }
+    .top-clean__item .item-content {
+      padding: 0 vw(18) vw(24);
+    }
+  }
 }
 
 .price-content {
