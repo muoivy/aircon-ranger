@@ -159,10 +159,17 @@
   &--green {
     color: #22B573;
   }
+  &--normal {
+  	font-size: 17px;
+  	line-height: 1.88235294;
+  }
 	@include sp() {
 		font-size: vw(12);
 		&--note {
 			font-size: vw(10);
+		}
+		&--normal {
+			font-size: vw(12);
 		}
 	}
 }
@@ -485,12 +492,20 @@
 		margin-bottom: 15px;
 		font-weight: 900;
 		letter-spacing: -0.06em;
+		span {
+			font-weight: 900;
+		}
 	}
 	&__copy {
 		font-size: 22px;
 		line-height: 1.90909091;
 		font-weight: bold;
 		margin-bottom: 44px;
+	}
+	&__txt {
+		font-size: 17px;
+		line-height: 1.88235294;
+		text-align: left;
 	}
 	&__image {
 		margin-bottom: 50px;
@@ -504,6 +519,9 @@
 		&__copy {
 			font-size: vw(18);
 			margin-bottom: vw(30);
+		}
+		&__txt {
+			font-size: vw(12);
 		}
 		&__image {
 			margin-bottom: vw(25);

@@ -1,0 +1,125 @@
+// -----------------------------------------------------------------
+// Flow
+// -----------------------------------------------------------------
+.flow-box {
+	border: 2px solid #000;
+	@include sp() {
+		border-width: vw(2);
+	}
+	&__ttl {
+		text-align: center;
+		font-size: 25px;
+		color: #fff;
+		background: $primary_color;
+		padding: 4px 0 9px;
+		@include sp() {
+			font-size: vw(16);
+			padding: vw(5) 0 vw(10);
+		}
+	}
+	&__content {
+		padding: 16px 45px 25px 50px;
+		@include sp() {
+			padding: vw(15) vw(20) vw(20);
+		}
+	}
+	&__list {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		margin-bottom: 5px;
+		li {
+			width: 50%;
+			font-size: 19px;
+			line-height: 1.89473684;
+			font-weight: 700;
+			padding-right: 20px;
+			text-indent: -1.2em;
+  		padding-left: 1.2em;
+			&:before {
+				content: '';
+				width: 17px;
+				height: 17px;
+				background: $primary_color;
+				border-radius: 50%;
+				display: inline-block;
+				margin-right: 5px;
+			}
+		}
+		@include sp() {
+			li {
+				width: 100%;
+				font-size: vw(14);
+				&:before {
+					width: vw(12);
+					height: vw(12);
+					margin-right: vw(5);
+				}
+			}
+		}
+	}
+}
+
+.flow-list {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	counter-reset: my-awesome-counter;
+	margin: 45px 0 30px;
+	&--blue {
+		.flow-list__item:after {
+			background: #356EB8;
+		}
+	}
+	&__item {
+		width: 330px;
+		margin-bottom: 40px;
+		position: relative;
+		counter-increment: my-awesome-counter;
+		&:after {
+			content: counter(my-awesome-counter);
+			width: 60px;
+			height: 60px;
+			background: $primary_color;
+			display: block;
+			font-size: 30px;
+			color: #fff;
+			line-height: 60px;
+			text-align: center;
+			font-weight: 700;
+			position: absolute;
+			top: 0;
+			left: 0;
+		}
+		.item-image {
+			margin-bottom: 15px;
+		}
+		.item-ttl {
+			text-align: center;
+			font-size: 20px;
+			color: $primary_color;
+		}
+		.item-txt {
+			margin-top: 7px;
+		}
+	}
+	@include sp() {
+		margin: vw(25) 0 vw(15);
+		&__item {
+			width: 100%;
+			margin-bottom: vw(25);
+			&:after {
+				width: vw(40);
+				height: vw(40);
+				font-size: vw(19);
+				line-height: vw(40);
+			}
+			.item-image {
+				margin-bottom: vw(15);
+			}
+			.item-ttl {
+				font-size: vw(14);
+			}
+		}
+	}
+}

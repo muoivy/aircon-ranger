@@ -28,12 +28,12 @@
           <h2 class="fat-nav__ttl">MENU</h2>
           <ul class="fat-nav__list">
             <li><a href="<?php echo $path; ?>">HOME</a></li>
-            <li><a href="<?php echo $path; ?>cleaning/">5つのこだわり</a></li>
+            <li><a href="<?php echo $path; ?>cleaning/">洗浄力のヒミツ</a></li>
             <li><a href="<?php echo $path; ?>price/">メニュー・料金</a></li>
             <li><a href="#">お掃除機能付きエアコン</a></li>
-            <li><a href="#">作業の流れ・ビフオーアフター</a></li>
-            <li><a href="#">よくある質問</a></li>
-            <li><a href="#">お客様の声</a></li>
+            <li><a href="<?php echo $path; ?>flow/">作業の流れ・ビフオーアフター</a></li>
+            <li><a href="<?php echo $path; ?>faq/">よくある質問</a></li>
+            <li><a href="<?php echo $path; ?>voice/">お客様の声</a></li>
             <li><a href="#">店舗案内・アクセス</a></li>
             <li><a href="#">ご依頼・お問い合わせ</a></li>
             <li><a href="#">新着情報・キャンペーン</a></li>
@@ -49,20 +49,18 @@
       <nav class="header-nav">
         <ul class="header-nav__list is-pc">
           <li><a href="<?php echo $path; ?>">HOME</a></li>
-          <li><a href="<?php echo $path; ?>cleaning/">5つのこだわり</a></li>
+          <li><a href="<?php echo $path; ?>cleaning/">洗浄力のヒミツ</a></li>
           <li><a href="<?php echo $path; ?>price/">メニュー・料金</a></li>
-          <li><a href="#">作業の流れ</a></li>
-          <li><a href="#">よくある質問</a></li>
-          <li><a href="#">お客様の声</a></li>
+          <li><a href="<?php echo $path; ?>flow/">作業の流れ</a></li>
+          <li><a href="<?php echo $path; ?>faq/">よくある質問</a></li>
+          <li><a href="<?php echo $path; ?>voice/">お客様の声</a></li>
           <li><a href="#">店舗案内・アクセス</a></li>
         </ul>
         <ul class="header-nav__list is-sp">
-          <li><a href="<?php echo $path; ?>cleaning/">5つの<br>こだわり</a></li>
+          <li><a href="<?php echo $path; ?>cleaning/">洗浄力の<br>ヒミツ</a></li>
           <li><a href="<?php echo $path; ?>price/">メニュー<br>料金</a></li>
-          <li><a href="#">作業の<br>流れ</a></li>
-          <li><a href="#">よくある<br>質問</a></li>
-          <!-- <li><a href="#">お客様の声</a></li>
-          <li><a href="#">店舗案内・アクセス</a></li> -->
+          <li><a href="<?php echo $path; ?>flow/">作業の<br>流れ</a></li>
+          <li><a href="<?php echo $path; ?>faq/">よくある<br>質問</a></li>
         </ul>
       </nav>
     </div>
