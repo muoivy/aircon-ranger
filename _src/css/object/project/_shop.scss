@@ -1,0 +1,106 @@
+// -----------------------------------------------------------------
+// Shop
+// -----------------------------------------------------------------
+.shop-info {
+  margin: 87px 0 0;
+  &__ttl {
+    text-align: center;
+    font-size: 35px;
+    color: $primary_color;
+    font-weight: 900;
+    margin: 37px 0 35px 0;
+  }
+  &__box {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+    &--text {
+      width: 485px;
+      p {
+        margin-bottom: 15px;
+      }
+    }
+    &--image {
+      width: 485px;
+    }
+  }
+  &__map {
+    font-size: 0;
+    iframe {
+
+    }
+  }
+}
+
+.shop-profile {
+  &__logo {
+    width: 400px;
+    margin: 0 auto 30px;
+  }
+  &__ttl {
+    text-align: center;
+    font-size: 33px;
+    line-height: 1.63636364;
+    font-weight: 900;
+    margin-bottom: 20px;
+    span {
+      font-weight: 900;
+    }
+  }
+  &__box {
+    display: flex;
+    &--text {
+      p {
+        margin-bottom: 25px;
+      }
+    }
+    &--image {
+      flex: 0 0 210px;
+      margin-left: 40px;
+    }
+  }
+}
+
+.shop-history {
+  &__ttl {
+    text-align: center;
+    font-size: 25px;
+    line-height: 1.76;
+    margin-bottom: 30px;
+  }
+  &__list {
+    line-height: 2;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+    dt {
+      width: 180px;
+      color: $primary_color;
+      font-weight: 700;
+    }
+    dd {
+      width: calc(100% - 180px);
+    }
+  }
+  &__box {
+    display: flex;
+    width: 650px;
+    margin: 0 auto;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    .item {
+      width: 310px;
+      &-image {
+        margin-bottom: 10px;
+      }
+      &-txt {
+        text-align: center;
+        font-size: 15px;
+        line-height: 1.73333333;
+        letter-spacing: -0.02em;
+        font-weight: 700;
+      }
+    }
+  }
+}

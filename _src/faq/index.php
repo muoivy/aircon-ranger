@@ -67,7 +67,7 @@
         			<li><a href="#faq05">保証・アフターフォローについて</a></li>
         		</ul>
 
-        		<h2 id="faq01" class="c-heading--h2 mt-60 mt-50--sp mb-45 mb-35--sp">ご依頼について</h2>
+        		<h2 id="faq01" class="c-heading--h2 mt-60 mt-40--sp mb-45 mb-25--sp">ご依頼について</h2>
         		<div class="faq-list">
 	        		<div class="faq-box">
 	        			<h3 class="faq-box__question">エアコンのクリーニングや修理はどのように依頼すればいいですか？</h3>
@@ -89,7 +89,7 @@
 	        		</div>
 	        	</div>
 
-        		<h2 id="faq02" class="c-heading--h2 mt-60 mt-50--sp mb-45 mb-35--sp">メニュー・料金について</h2>
+        		<h2 id="faq02" class="c-heading--h2 mt-60 mt-40--sp mb-45 mb-25--sp">メニュー・料金について</h2>
         		<div class="faq-list">
 	        		<div class="faq-box">
 	        			<h3 class="faq-box__question">エアコンの状態が分からないのですが、どのメニューを選べばいいですか？</h3>
@@ -129,7 +129,7 @@
 	        		</div>
 	        	</div>
 
-        		<h2 id="faq03" class="c-heading--h2 mt-60 mt-50--sp mb-45 mb-35--sp">お支払い方法について</h2>
+        		<h2 id="faq03" class="c-heading--h2 mt-60 mt-40--sp mb-45 mb-25--sp">お支払い方法について</h2>
         		<div class="faq-list">
 		        	<div class="faq-box">
 		      			<h3 class="faq-box__question">お支払いはどのようにすればいいですか？クレジットカードは使えますか？</h3>
@@ -139,7 +139,7 @@
 		      		</div>
 		      	</div>
 
-	      		<h2 id="faq04" class="c-heading--h2 mt-60 mt-50--sp mb-45 mb-35--sp">作業内容について</h2>
+	      		<h2 id="faq04" class="c-heading--h2 mt-60 mt-40--sp mb-45 mb-25--sp">作業内容について</h2>
 	      		<div class="faq-list">
 		        	<div class="faq-box">
 		      			<h3 class="faq-box__question">来てもらう前に準備するものはありますか？</h3>
@@ -173,7 +173,7 @@
 		      		</div>
 		      	</div>
 
-	      		<h2 id="faq05" class="c-heading--h2 mt-60 mt-50--sp mb-45 mb-35--sp">保証・アフターフォローについて</h2>
+	      		<h2 id="faq05" class="c-heading--h2 mt-60 mt-40--sp mb-45 mb-25--sp">保証・アフターフォローについて</h2>
 	      		<div class="faq-list">
 		      		<div class="faq-box">
 		      			<h3 class="faq-box__question">作業中・作業後に不具合が出た場合、故障した場合の保証や保険はありますか？</h3>
@@ -196,7 +196,7 @@
 		      	</div>
         	</div>
         	<!-- .faq -->
-        	
+
         </div>
       </section>
       <!-- .page-content -->

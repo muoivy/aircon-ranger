@@ -3,6 +3,9 @@
 // -----------------------------------------------------------------
 .faq {
 	padding: 45px 0 0;
+  @include sp() {
+    padding: vw(25) 0 0;
+  }
 }
 
 .faq-nav {
@@ -28,10 +31,27 @@
 			text-decoration: underline;
 		}
 	}
+  @include sp() {
+    margin-top: vw(20);
+    li {
+      width: 100%;
+      margin: 0 0 vw(10) 0;
+    }
+    a {
+      font-size: vw(14);
+      &:before {
+        width: vw(10);
+        height: vw(10);
+      }
+    }
+  }
 }
 
 .faq-list {
 	margin-bottom: 84px;
+  @include sp() {
+    margin-bottom: vw(40);
+  }
 }
 
 .faq-box {
@@ -40,6 +60,8 @@
   margin-bottom: 23px;
   &:last-child {
   	border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
   }
 	&__question {
 		font-size: 23px;
@@ -69,4 +91,24 @@
 			}
   	}
 	}
+  @include sp() {
+    border-bottom-width: vw(2);
+    padding-bottom: vw(20);
+    margin-bottom: vw(15);
+    &__question {
+      font-size: vw(15);
+      &:before {
+        margin-right: vw(10);
+        margin-left: vw(-5);
+      }
+    }
+    &__answer {
+      p {
+        &:before {
+          margin: 0 vw(12) 0 vw(-12);
+          font-size: vw(15);
+        }
+      }
+    }
+  }
 }

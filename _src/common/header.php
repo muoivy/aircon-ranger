@@ -34,7 +34,7 @@
             <li><a href="<?php echo $path; ?>flow/">作業の流れ・ビフオーアフター</a></li>
             <li><a href="<?php echo $path; ?>faq/">よくある質問</a></li>
             <li><a href="<?php echo $path; ?>voice/">お客様の声</a></li>
-            <li><a href="#">店舗案内・アクセス</a></li>
+            <li><a href="<?php echo $path; ?>shop/">店舗案内・アクセス</a></li>
             <li><a href="#">ご依頼・お問い合わせ</a></li>
             <li><a href="#">新着情報・キャンペーン</a></li>
             <li><a href="#">エアコンクリーニングレポート</a></li>
@@ -54,7 +54,7 @@
           <li><a href="<?php echo $path; ?>flow/">作業の流れ</a></li>
           <li><a href="<?php echo $path; ?>faq/">よくある質問</a></li>
           <li><a href="<?php echo $path; ?>voice/">お客様の声</a></li>
-          <li><a href="#">店舗案内・アクセス</a></li>
+          <li><a href="<?php echo $path; ?>shop/">店舗案内・アクセス</a></li>
         </ul>
         <ul class="header-nav__list is-sp">
           <li><a href="<?php echo $path; ?>cleaning/">洗浄力の<br>ヒミツ</a></li>
