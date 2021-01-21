@@ -20,7 +20,7 @@
           <h1 class="header-main__logo"><img src="<?php echo $path; ?>img/logo_main.svg" alt="SENDAI AIRCON RANGER"><span class="header-main__logo--txt">極上エアコン洗浄 仙台エアコンレンジャー</span></h1>
           <div class="header-main__alpha"><img src="<?php echo $path; ?>img/logo_alpha.png" alt="運営会社 ALPHA"></div>
         </div>
-        <div class="header-main__btn"><a href="#"><img src="<?php echo $path; ?>img/btn_email_01.png" alt="メール予約・お問い合わせ"></a></div>
+        <div class="header-main__btn"><a href="<?php echo $path; ?>contact/"><img src="<?php echo $path; ?>img/btn_email_01.png" alt="メール予約・お問い合わせ"></a></div>
       </div>
 
       <div class="fat-nav">
@@ -35,7 +35,7 @@
             <li><a href="<?php echo $path; ?>faq/">よくある質問</a></li>
             <li><a href="<?php echo $path; ?>voice/">お客様の声</a></li>
             <li><a href="<?php echo $path; ?>shop/">店舗案内・アクセス</a></li>
-            <li><a href="#">ご依頼・お問い合わせ</a></li>
+            <li><a href="<?php echo $path; ?>contact/">ご依頼・お問い合わせ</a></li>
             <li><a href="#">新着情報・キャンペーン</a></li>
             <li><a href="#">エアコンクリーニングレポート</a></li>
             <li><a href="<?php echo $path; ?>review/">クチコミサイトからの完全撤退</a></li>

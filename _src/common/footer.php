@@ -45,7 +45,7 @@
       <p class="footer-address">〒989-2421 宮城県岩沼市下野郷切新田1-1　<br class="is-sp"><a href="#" class="footer-address-link">アクセス方法</a><br>Tel : 0223-22-0912<br>Fax : 0223-22-0913</p>
       <p class="footer-tel">Tel<span class="footer-tel-number">0223-22-0912</span></p>
       <p class="footer-time">電話受付 9:00〜18:00（土日・祝を除く）</p>
-      <a href="#" class="footer-btn"><img src="<?php echo $path; ?>img/btn_email_02.png" alt="メール予約・お問い合わせ"></a>
+      <a href="<?php echo $path; ?>contact/" class="footer-btn"><img src="<?php echo $path; ?>img/btn_email_02.png" alt="メール予約・お問い合わせ"></a>
       <p class="footer-note">（※ 文章はダミーです）極上のクリーニングを求めるなら「アルファクリーンシステム」へ！仙台市内・宮城県内対応の極上クリーニング・掃除専門業者です。店舗やオフィスの定期クリーニング、ハウスクリーニングなど、クリーニング・清掃・掃除なら技術もサービスも一級品！</p>
     </div>
   </div>

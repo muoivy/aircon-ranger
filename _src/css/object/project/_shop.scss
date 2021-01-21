@@ -2,13 +2,20 @@
 // Shop
 // -----------------------------------------------------------------
 .shop-info {
-  margin: 87px 0 0;
+  margin: 87px 0 103px;
+  @include sp() {
+    margin: vw(40) 0 vw(50);
+  }
   &__ttl {
     text-align: center;
     font-size: 35px;
     color: $primary_color;
     font-weight: 900;
     margin: 37px 0 35px 0;
+    @include sp() {
+      font-size: vw(17);
+      margin: vw(20) 0 vw(10) 0;
+    }
   }
   &__box {
     display: flex;
@@ -20,39 +27,68 @@
       p {
         margin-bottom: 15px;
       }
+      ul > li {
+        font-size: 17px;
+        line-height: 1.88235294;
+        font-weight: 700;
+        text-indent: -1.3em;
+        padding-left: 1.3em;
+      }
     }
     &--image {
       width: 485px;
     }
+    @include sp() {
+      margin-bottom: vw(20);
+      &--text {
+        width: 100%;
+        margin-bottom: vw(15);
+        p {
+          margin-bottom: vw(10);
+        }
+        ul > li {
+          font-size: vw(12);
+        }
+      }
+      &--image {
+        width: 100%;
+      }
+    }
   }
   &__map {
     font-size: 0;
-    iframe {
-
+    @include sp() {
+      iframe {
+        height: vw(300);
+      }
     }
   }
 }
 
 .shop-profile {
+  padding-bottom: 111px;
   &__logo {
     width: 400px;
-    margin: 0 auto 30px;
+    margin: 70px auto 40px;
   }
   &__ttl {
     text-align: center;
     font-size: 33px;
     line-height: 1.63636364;
     font-weight: 900;
-    margin-bottom: 20px;
+    margin-bottom: 32px;
     span {
       font-weight: 900;
     }
   }
   &__box {
     display: flex;
+    margin-bottom: 6px;
     &--text {
+      margin-top: -8px;
       p {
-        margin-bottom: 25px;
+        line-height: 2;
+        margin-bottom: 28px;
       }
     }
     &--image {
@@ -60,20 +96,55 @@
       margin-left: 40px;
     }
   }
+  @include sp() {
+    padding-bottom: vw(50);
+    &__logo {
+      width: vw(200);
+      margin: vw(35) auto vw(20);
+    }
+    &__ttl {
+      font-size: vw(19);
+      margin-bottom: vw(20);
+    }
+    &__box {
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: vw(20);
+      &--text {
+        margin-top: 0;
+        margin-bottom: 0;
+        p {
+          margin-bottom: vw(15);
+        }
+      }
+      &--image {
+        flex: 0 0 50%;
+        margin-left: 0;
+      }
+    }
+  }
 }
 
 .shop-history {
+  margin-bottom: 67px;
+  @include sp() {
+    margin-bottom: vw(30);
+  }
   &__ttl {
     text-align: center;
     font-size: 25px;
     line-height: 1.76;
-    margin-bottom: 30px;
+    margin-bottom: 34px;
+    @include sp() {
+      font-size: vw(16);
+      margin-bottom: vw(15);
+    }
   }
   &__list {
     line-height: 2;
     display: flex;
     flex-wrap: wrap;
-    margin-bottom: 45px;
+    margin-bottom: 51px;
     dt {
       width: 180px;
       color: $primary_color;
@@ -81,6 +152,16 @@
     }
     dd {
       width: calc(100% - 180px);
+    }
+    @include sp() {
+      margin-bottom: vw(30);
+      dt {
+        width: 100%;
+      }
+      dd {
+        width: 100%;
+        margin-bottom: vw(5);
+      }
     }
   }
   &__box {
@@ -92,7 +173,7 @@
     .item {
       width: 310px;
       &-image {
-        margin-bottom: 10px;
+        margin-bottom: 11px;
       }
       &-txt {
         text-align: center;
@@ -100,6 +181,20 @@
         line-height: 1.73333333;
         letter-spacing: -0.02em;
         font-weight: 700;
+      }
+    }
+    @include sp() {
+      width: 100%;
+      .item {
+        width: 100%;
+        margin-bottom: vw(25);
+        &-image {
+          margin-bottom: vw(10);
+        }
+        &-txt {
+          font-size: vw(10);
+          letter-spacing: 0;
+        }
       }
     }
   }
