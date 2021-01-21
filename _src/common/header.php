@@ -36,8 +36,8 @@
             <li><a href="<?php echo $path; ?>voice/">お客様の声</a></li>
             <li><a href="<?php echo $path; ?>shop/">店舗案内・アクセス</a></li>
             <li><a href="<?php echo $path; ?>contact/">ご依頼・お問い合わせ</a></li>
-            <li><a href="#">新着情報・キャンペーン</a></li>
-            <li><a href="#">エアコンクリーニングレポート</a></li>
+            <li><a href="<?php echo $path; ?>news/">新着情報・キャンペーン</a></li>
+            <li><a href="<?php echo $path; ?>result/">エアコンクリーニングレポート</a></li>
             <li><a href="<?php echo $path; ?>review/">クチコミサイトからの完全撤退</a></li>
           </ul>
           <p class="fat-nav__tel"><a href="tel:0223-22-0912">Tel<span>0223-22-0912</span></a></p>

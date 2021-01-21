@@ -7,7 +7,7 @@
 	margin-bottom: 29px;
 	ul {
 		counter-reset: li;
-	} 
+	}
 	li {
 		font-size: 20px;
 		font-weight: 700;
@@ -199,9 +199,12 @@
 				width: 0;
 				height: 0;
 				&:checked {
-					& + .form-radio__control:before {
-						transform: scale(1);
-					} 
+					& + .form-radio__control {
+            border-color: $primary_color;
+            &:before {
+              transform: scale(1);
+            }
+          }
 				}
 			}
 		}
@@ -221,7 +224,7 @@
 		  	transform: scale(0);
 		  	display: block;
 		  	transition: 180ms transform ease-in-out;
-		  	background: #000;
+		  	background: $primary_color;
 		  }
 		  @include sp() {
 		  	width: vw(16);
@@ -241,23 +244,65 @@
 		}
 	}
 
+  .form-checkbox {
+    position: relative;
+    padding-left: 25px;
+    cursor: pointer;
+    font-weight: 400;
+    input[type=checkbox] {
+      display: none;
+      &:checked + span {
+        &:before {
+          border-color: $primary_color;
+        }
+        &:after {
+          transform: rotate(40deg) scale(1);
+        }
+      }
+    }
+    span {
+      line-height: 25px;
+      &:before {
+        content: '';
+        border: 1px solid #000;
+        width: 16px;
+        height: 16px;
+        position: absolute;
+        left: 0;
+        top: 6px;
+        margin-right: 10px;
+        display: inline-block;
+        vertical-align: middle;
+        transition: 180ms transform ease-in-out;
+        @include sp() {
+          width: vw(12);
+          height: vw(12);
+          top: vw(5);
+          margin-right: vw(8);
+        }
+      }
+      &:after {
+        content: '';
+        position: absolute;
+        top: 5px;
+        left: 5px;
+        width: 6px;
+        height: 14px;
+        border-right: 2px solid #cb000f;
+        border-bottom: 2px solid #cb000f;
+        transform: rotate(40deg) scale(0);
+        transition: 180ms transform ease-in-out;
+        @include sp() {
+          width: vw(6);
+          left: vw(3);
+          height: vw(10);
+        }
+      }
+    }
+  }
+
 	input {
 		padding: 11px 22px 10px;
-		&[type='checkbox'] {
-			border: 1px solid #000;
-			width: 14px;
-			height: 14px;
-			& + label {
-				cursor: pointer;
-			}
-		}
-		@include sp() {
-			padding: vw(10);
-			&[type=radio] {
-				width: vw(10);
-				height: vw(10);
-			}
-		}
 	}
 	textarea {
 		padding: 20px 22px;

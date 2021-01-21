@@ -27,7 +27,7 @@
 
 <div class="link-list-sp is-sp">
   <div class="item">
-    <a href="#">家庭用<br>エアコン<span class="txt01">クリーニング</span></a>  
+    <a href="#">家庭用<br>エアコン<span class="txt01">クリーニング</span></a>
   </div>
   <div class="item">
     <a href="#">業務用<br>エアコン<span class="txt01">クリーニング</span></a>

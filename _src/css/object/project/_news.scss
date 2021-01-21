@@ -1,0 +1,129 @@
+// -----------------------------------------------------------------
+// News
+// -----------------------------------------------------------------
+
+.news-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 17px;
+  margin: 27px 0 66px;
+  li {
+    margin-right: 30px;
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+  a {
+    &:hover {
+      text-decoration: underline;
+    }
+    &:before {
+      content: '';
+      width: 15px;
+      height: 15px;
+      background: $primary_color;
+      display: inline-block;
+      border-radius: 50%;
+      vertical-align: middle;
+      margin-right: 5px;
+    }
+  }
+  @include sp() {
+    font-size: vw(12);
+    margin: vw(20) 0 vw(30);
+    li {
+      width: 100%;
+      margin-right: 0;
+      margin-bottom: vw(10);
+    }
+    a {
+      &:before {
+        width: vw(13);
+        height: vw(13);
+      }
+    }
+  }
+}
+
+.news-article {
+  margin-bottom: 140px;
+  &__head {
+    display: flex;
+    align-items: center;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    .category {
+      font-size: 16px;
+      color: #fff;
+      background: $primary_color;
+      padding: 6px 28px;
+      margin-right: 11px;
+    }
+  }
+  &__ttl {
+    font-size: 30px;
+    color: $primary_color;
+    text-align: center;
+    font-weight: 900;
+    border-bottom: 4px solid #000;
+    margin-bottom: 30px;
+    padding-bottom: 26px;
+  }
+  &__thumb {
+    width: 485px;
+    margin: 55px auto 56px;
+  }
+  &__content {
+    h3 {
+      font-size: 30px;
+    }
+    p {
+      font-size: 17px;
+      line-height: 1.88235294;
+      margin-bottom: 32px;
+    }
+    .image {
+      text-align: center;
+    }
+  }
+  @include sp() {
+    margin-bottom: vw(70);
+    &__head {
+      font-size: vw(12);
+      margin-bottom: vw(20);
+      .category {
+        font-size: vw(11);
+        padding: vw(5) vw(20);
+      }
+    }
+    &__ttl {
+      font-size: vw(17);
+      border-bottom-width: 2px;
+      margin-bottom: vw(30);
+      padding-bottom: vw(15);
+    }
+    &__thumb {
+      width: 100%;
+      margin-bottom: vw(20);
+    }
+    &__content {
+      h3 {
+        font-size: vw(17);
+      }
+      p {
+        font-size: vw(12);
+        margin-bottom: vw(15);
+      }
+    }
+  }
+}
+
+.news-note {
+  margin-bottom: 125px;
+  @include sp() {
+    margin-bottom: vw(80);
+  }
+}

@@ -186,10 +186,10 @@
 
 							<div class="contact-mail__check c-text--normal">
 								<p>迷惑メール防止のため必ずチェック<br class="is-sp">を入れてください</p>
-								<div>
-									<input type="checkbox" name="お問い合わせ項目" value="ここをチェックを入れてください" id="fcheck">
-									<label for="fcheck">ここをチェックを入れてください</label>
-								</div>
+                <label class="form-checkbox">
+                  <input type="checkbox" name="お問い合わせ項目" value="ここをチェックを入れてください">
+                  <span class="lever">ここをチェックを入れてください</span>
+                </label>
 							</div>
 
 							<div class="contact-mail__submit">
