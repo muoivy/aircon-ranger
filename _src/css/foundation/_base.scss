@@ -45,6 +45,10 @@ a {
 a[href^="tel:"] {
   cursor: default;
   text-decoration: none;
+  pointer-events: none;
+  @include sp() {
+    pointer-events: auto;
+  }
 }
 
 img {

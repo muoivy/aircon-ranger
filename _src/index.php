@@ -56,7 +56,7 @@
 
       <div class="link-list-sp is-sp">
         <div class="item">
-          <a href="#">家庭用<br>エアコン<span class="txt01">クリーニング</span></a>  
+          <a href="#">家庭用<br>エアコン<span class="txt01">クリーニング</span></a>
         </div>
         <div class="item">
           <a href="#">業務用<br>エアコン<span class="txt01">クリーニング</span></a>
@@ -75,7 +75,7 @@
               <p class="time">電話受付 9:00〜18:00（土日・祝を除く）</p>
             </div>
             <div class="top-contact__btn">
-              <a href="#"><img src="img/btn_email_01.png" alt="メール予約・お問い合わせ"></a>
+              <a href="contact/"><img src="img/btn_email_01.png" alt="メール予約・お問い合わせ"></a>
             </div>
           </div>
           <p class="top-contact__box">新型コロナウイルスに対する当店の<br class="is-sp">取り組み</p>
@@ -350,18 +350,7 @@
       </section>
       <!-- .top-area -->
 
-      <section class="top-inquiry">
-        <div class="inner">
-          <div class="top-inquiry__content">
-            <h2 class="top-inquiry__ttl">エアコンクリーニングの<br class="is-sp">ご予約・お問い合わせ</h2>
-            <p class="top-inquiry__copy">ご予約はお電話またはWEB<br class="is-sp">予約をご利用ください！<br>お急ぎの方はお電話がおすすめです。</p>
-            <p class="top-inquiry__tel">Tel<span class="number">0223-22-0912</span></p>
-            <p class="top-inquiry__time">電話受付 9:00〜18:00（土日・祝を除く）</p>
-            <a href="#" class="top-inquiry__btn"><img src="img/btn_email_02.png" alt="メール予約・お問い合わせ"></a>
-          </div>
-        </div>
-      </section>
-      <!-- .top-inquiry -->
+      <?php include 'common/inquiry.php'; ?>
 
       <section class="top-offer">
         <div class="inner">
