@@ -90,6 +90,11 @@
 			  position: relative;
 			}
   	}
+    a {
+      &:hover {
+        text-decoration: underline;
+      }
+    }
 	}
   @include sp() {
     border-bottom-width: vw(2);

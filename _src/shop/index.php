@@ -90,7 +90,7 @@
             <h2 class="c-heading--h2">会社案内</h2>
 
             <div class="shop-profile__logo"><img src="../img/logo_alpha_02.svg" alt=""></div>
-            <h3 class="shop-profile__ttl"><span class="c-text--red">“長期にわたってキレイに<br class="is-sp">保つこと”が</span><br>アルファクリーンシステムの<br class="is-sp">ーマです。</h3>
+            <h3 class="shop-profile__ttl"><span class="c-text--red">“長期にわたってキレイに<br class="is-sp">保つこと”が</span><br>アルファクリーンシステムの<br class="is-sp">テーマです。</h3>
 
             <div class="shop-profile__box">
               <div class="shop-profile__box--text">
