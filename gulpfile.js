@@ -31,7 +31,8 @@
     connect = require('gulp-connect-php'),
     del = require('del'),
     includer = require('gulp-html-ssi'),
-    imagemin = require('gulp-imagemin');
+    imagemin = require('gulp-imagemin'),
+    stripCssComments = require('gulp-strip-css-comments');
 
   console.log('Gulp', devBuild ? 'development' : 'production', 'build');
 
@@ -68,15 +69,14 @@
       autoprefixer: {
         browsers: ['last 2 versions', 'ie >= 10', 'iOS >= 8', 'Android >= 4'],
       },
-      opacity: true,
-      pseudoElements: false,
-      minifier: true,
-      minifier: {
-        removeAllComments: true,
-      }
+      minifier: false
     }))
     .pipe(sourcemaps ? sourcemaps.write() : noop())
     .pipe(notify('Complete Sass'))
+    .pipe(stripCssComments({
+      preserve: false,
+      whitespace: false
+    }))
     .pipe(dest(sources.styles))
     .pipe(browserSync ? browserSync.reload({ stream: true }) : noop());
   }

@@ -38,7 +38,7 @@
 
       <section class="page-mainvisual">
         <div class="inner">
-          <h2 class="page-mainvisual__ttl">洗浄力のヒミツ</h2>
+          <h2 class="page-mainvisual__ttl">5つのこだわり</h2>
         </div>
       </section>
       <!-- .page-mainvisual -->
@@ -47,7 +47,7 @@
         <div class="inner">
           <ul class="c-breadcrumb">
             <li class="c-breadcrumb__item"><a href="../">HOME</a></li>
-            <li class="c-breadcrumb__item">洗浄力のヒミツ</li>
+            <li class="c-breadcrumb__item">5つのこだわり</li>
           </ul>
         </div>
       </div>

@@ -1,0 +1,12 @@
+  @charset "UTF-8";
+
+  .aligncenter {
+      text-align: center;
+      margin: auto;
+  }
+
+  img.aligncenter {
+      display: block;
+      text-align: center;
+      margin: auto;
+  }

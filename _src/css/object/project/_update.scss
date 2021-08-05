@@ -1,0 +1,103 @@
+// -----------------------------------------------------------------
+// Update
+// -----------------------------------------------------------------
+
+/*------------
+    汎用CSS
+    -------------*/
+
+
+  /*横並びバナー*/
+
+  .list_bn {
+      display: flex;
+      flex-wrap: wrap;
+  }
+
+  .list_bn a {
+      text-decoration: none;
+  }
+
+  .list_bn img {
+      margin-bottom: 15px;
+  }
+
+  .list_bn_txt {}
+
+  .list_bn2 li {
+      width: 48%;
+      margin-left: 1%;
+      margin-right: 1%;
+  }
+
+  @media screen and (max-width:768px) {
+      .list_bn2 li {
+          width: 98%;
+          margin-left: 1%;
+          margin-right: 1%;
+          margin-bottom: 5%;
+          font-size: 0.9em;
+      }
+  }
+
+  /*box*/
+  .box_yello {
+      border: 1px solid #F53232;
+      background: #FFF082;
+      padding: 8px 30px;
+      font-weight: bold;
+      font-size: 1.2em;
+      margin-bottom: 20px;
+  }
+
+  /*font*/
+  .bold {
+      font-weight: bold;
+  }
+
+  .fs90 {
+      font-size: 0.90em;
+  }
+
+  .fs95 {
+      font-size: 0.95em;
+  }
+
+  .fs110 {
+      font-size: 1.1em;
+  }
+
+  .fs120 {
+      font-size: 1.2em;
+  }
+
+  .fs130 {
+      font-size: 1.3em;
+  }
+
+  /*fontcolor*/
+  .c-red {
+      color: #F53232;
+  }
+
+  .c-yellow {
+      color: #FFE65A;
+  }
+
+  .c-green {
+      color: #22B573;
+  }
+
+  .c-orange {
+      color: #FF9600;
+  }
+
+
+  /*背景色*/
+  .bg_yellow {
+      background: #FFE65A;
+  }
+
+  .bg_red {
+      background: #F53232;
+  }
