@@ -172,6 +172,7 @@
 
         <div class="page-scroll-top"><a href="#" class="js-scrollUp"><img src="../img/icon_arrow_04.svg" alt=""></a></div>
 
+        <?php include '../common/footer_link.php'; ?>
         <?php include '../common/footer.php'; ?>
     </div>
     <!-- wrapper -->

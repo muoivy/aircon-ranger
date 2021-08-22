@@ -210,7 +210,7 @@
     parallel(scssTask),
     copyApp,
     //htmlSSI,
-    imagesMin,
+    //imagesMin,
     delNotUsed,
   );
 

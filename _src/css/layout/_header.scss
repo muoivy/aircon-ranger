@@ -78,9 +78,9 @@
 	&-main {
 		display: flex;
 		justify-content: space-between;
-		padding: 13px 0 23px;
+		padding: 13px 0 27px;
 		@include sp() {
-			padding: vw(15) 0 vw(20);
+			padding: vw(15) 0;
 		}
 		&__left {
 			display: flex;
@@ -88,7 +88,7 @@
 		}
 		&__logo {
 			width: 432px;
-			margin-right: 28px;
+			margin-right: 23px;
 			&--txt {
 				display: block;
 				font-size: 21px;
@@ -118,16 +118,26 @@
 			}
 		}
 		&__btn {
-			width: 230px;
+			display: flex;
 			margin-top: 8px;
-			border: 1px solid #000;
-			border-radius: 7px;
-			box-shadow: 0 4px #000;
-			transition-duration: .1s;
-			&:hover {
-				box-shadow: 0 2px #000;
-				transform: translateY(2px);
-				opacity: .8;
+			a {
+				display: block;
+				border: 1px solid #000;
+				border-radius: 7px;
+				box-shadow: 0 4px #231815;
+				transition-duration: .1s;
+				&:hover {
+					box-shadow: 0 2px #231815;
+					transform: translateY(2px);
+					opacity: .8;
+				}
+			}
+			.btn-line {
+				width: 96px;
+			}
+			.btn-contact {
+				width: 190px;
+				margin-left: 12px;
 			}
 			@include sp() {
 				display: none;
@@ -274,10 +284,6 @@
 	    font-size: 20px;
 	    font-weight: 700;
 	    border-bottom: 1px solid $primary_color;
-	    &:nth-child(11),
-	    &:nth-child(12) {
-	    	border-bottom: none;
-	    }
 	    a {
 	    	padding: 27px 0;
 	    	display: block;

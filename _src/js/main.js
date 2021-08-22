@@ -83,7 +83,55 @@
         $('body,html').animate({scrollTop:position}, speed, 'swing');
         return false;
       });
-    
+      
+    });
+
+    $(document).ready(function () {
+      var maxMobileSize = 768; // this value should match the media query
+
+      // Resize and Reorientation code borrowed and modified from this StackOverflow answer:
+      // http://stackoverflow.com/a/6603537
+      var previousOrientation = window.orientation;
+
+      var checkOrientation = function() {
+        if(window.orientation !== previousOrientation){
+          previousOrientation = window.orientation;
+          checkScreenSize();
+        }
+      };
+
+      var checkScreenSize = function() {
+        var width = $(window).width();
+
+        if (width < maxMobileSize) {
+          handleMobile();
+        } else {
+          handleDesktop();
+        }
+      }
+
+      window.addEventListener("resize", checkScreenSize, false);
+      window.addEventListener("orientationchange", checkOrientation, false);
+
+      // Android doesn't always fire orientationChange on 180 degree turns
+      setInterval(checkOrientation, 2000);
+
+
+      function handleMobile() {
+        console.log('mobile');
+        $(".js-tabs-head").click(function(){
+          $(this).next('.js-tabs-content').not(':animated').slideToggle();
+          $(this).find('.item-ttl').toggleClass('active');
+        });
+      }
+
+      function handleDesktop() {
+        console.log('Desktop');
+        $(".js-tabs-head").off('click');
+      }
+
+      // Need to run this on first load
+      checkScreenSize();
     });
 
 }();

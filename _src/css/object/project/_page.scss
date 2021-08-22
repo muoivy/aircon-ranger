@@ -17,7 +17,7 @@
 		transform: translateX(-50%);
 	}
 	&__ttl {
-		font-size: 36px;
+		font-size: 34px;
 		color: #fff;
 		font-weight: 900;
 		text-align: center;
@@ -69,7 +69,7 @@
 }
 
 .c-heading--h2 {
-	font-size: 32px;
+	font-size: 23px;
 	font-weight: 900;
 	letter-spacing: 0.03em;
 	position: relative;
@@ -95,13 +95,18 @@
 		bottom: 0;
 		left: 0;
 	}
+	&.blue {
+		&:before {
+			background: #356EB8;
+		}
+	}
 	@include sp() {
-		font-size: vw(21);
-		padding: 1px 0 11px vw(20);
-		margin: vw(20) 0 vw(10);
+		font-size: vw(14);
+		padding: 1px 0 9px vw(20);
+		margin: vw(20) 0 vw(15);
 		margin-top: vw(5);
 		&:before {
-			width: vw(6);
+			width: vw(8);
 		}
 		&:after {
 			height: vw(2);
@@ -491,8 +496,8 @@
 	text-align: center;
 	margin: 32px 0 55px;
 	&__ttl {
-		font-size: 50px;
-		line-height: 1.6;
+		font-size: 35px;
+		line-height: 1.71428571;
 		margin-bottom: 15px;
 		font-weight: 900;
 		letter-spacing: -0.06em;
@@ -515,10 +520,10 @@
 		margin-bottom: 50px;
 	}
 	@include sp() {
-		margin: vw(30) 0 vw(40);
+		margin: vw(10) 0 vw(20);
 		&__ttl {
-			font-size: vw(25);
-			margin-bottom: vw(15);
+			font-size: vw(16);
+			margin-bottom: vw(10);
 		}
 		&__copy {
 			font-size: vw(18);

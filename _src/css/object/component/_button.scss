@@ -32,12 +32,12 @@
     min-width: 350px;
   }
 	@include sp() {
-		min-width: 100%;
-		line-height: vw(48);
-		font-size: vw(12);
-		border-radius: vw(24);
-		border-width: vw(2); 
-		padding: 0;
+		min-width: vw(200);
+		line-height: vw(44);
+		font-size: vw(14);
+		border-radius: vw(23);
+		border-width: 1px; 
+		padding: 0 vw(40) 0 vw(25);
 		&:after {
 			width: vw(12);
 			height: vw(18);
